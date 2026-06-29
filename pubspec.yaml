@@ -1,0 +1,51 @@
+name: flashcode_ios
+description: "FlashCode - Personal DSA Revision Companion"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.0
+
+  # Networking
+  dio: ^5.9.0
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  provider: ^6.1.2
+
+  # Secure JWT Storage
+  flutter_secure_storage: ^9.2.4
+
+  # Local Preferences (Theme, Last Sync)
+  shared_preferences: ^2.5.3
+
+  # Local Notifications
+  flutter_local_notifications: ^19.4.0
+
+  # Date & Time Formatting
+  intl: ^0.20.2
+
+  # Flashcard Swiping
+  flutter_card_swiper: ^7.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
